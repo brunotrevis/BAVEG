@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BaVeG — Comunidade dos Veteranos (protótipo)</title>
+<meta name="description" content="Protótipo da comunidade online da Bateria de Veteranos de Guarapuava. Dados fictícios.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E2616">
+<meta property="og:title" content="BaVeG — Protótipo da comunidade">
+<meta property="og:description" content="Veja como vai ficar a comunidade online da Bateria de Veteranos de Guarapuava. Dados fictícios.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E2616'/%3E%3Cpath d='M14 40 L32 26 L50 40' stroke='%23C29A3A' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/saira-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Pular para o conteúdo</a>
+
+  <div class="demo" role="region" aria-label="Controles do protótipo">
+    <span class="demo-flag"><b>Protótipo</b><span class="hide-sm"> · dados e imagens fictícios</span></span>
+    <div class="demo-group" role="group" aria-label="Ver como">
+      <span class="demo-lbl hide-sm">Ver como</span>
+      <button type="button" data-role="visitante">Visitante</button>
+      <button type="button" data-role="membro">Membro</button>
+      <button type="button" data-role="diretoria">Diretoria</button>
+    </div>
+    <div class="demo-group" role="group" aria-label="Opção do orçamento">
+      <span class="demo-lbl hide-sm">Orçamento</span>
+      <button type="button" data-opt="a" title="Opção A: mural da diretoria">Opção A</button>
+      <button type="button" data-opt="b" title="Opção B: com curtidas e comentários">Opção B</button>
+    </div>
+  </div>
+
+  <div id="app" tabindex="-1"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="modal" hidden></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/art.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
